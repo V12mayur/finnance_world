@@ -1,0 +1,7 @@
+{
+  "compilerOptions": {
+    "types": ["node"],
+    "checkJs": false
+  },
+  "exclude": ["node_modules", "build"]
+}
